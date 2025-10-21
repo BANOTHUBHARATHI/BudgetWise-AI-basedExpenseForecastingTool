@@ -19,11 +19,12 @@
    source venv/bin/activate   # Linux/macOS
    venv\Scripts\activate    # Windows
    pip install -r requirements.txt
+   cd app
    ```
 
 2. Run the Streamlit app:
    ```bash
-   streamlit run app/streamlit_app.py
+   streamlit run streamlit_app.py
    ```
 
 3. Upload `data/sample_expenses.csv` or your own CSV with columns: `date,category,amount`
